@@ -1,0 +1,9 @@
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1000/1000 [00:15<00:00, 62.51it/s]
+                   all       1000      34560      0.807      0.677      0.745       0.53
+                   car        998      31562      0.906      0.811      0.878       0.62
+                 truck        472       1508      0.696      0.445      0.525      0.345
+                   bus        509       1490       0.82      0.776      0.831      0.626
+Speed: 0.2ms preprocess, 9.7ms inference, 0.0ms loss, 0.8ms postprocess per image
+FPS (include: preprocess, inference, postprocess):  93.59
+FPS (inference): 103.44
+Results saved to FPS\hazydet-fleiou-yolo11n-5c4c-carafe-SCS2

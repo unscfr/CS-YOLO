@@ -1,0 +1,16 @@
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 548/548 [00:09<00:00, 56.09it/s]
+                   all        548      38759      0.483      0.364      0.373      0.223
+            pedestrian        520       8844      0.529      0.363      0.404       0.18
+                people        482       5125      0.506      0.297      0.322      0.125
+               bicycle        364       1287      0.276      0.116      0.103     0.0421
+                   car        515      14064      0.713      0.761      0.786      0.558
+                   van        421       1975      0.536      0.418      0.439      0.311
+                 truck        266        750      0.474      0.348      0.341      0.224
+              tricycle        337       1045      0.378      0.284      0.246      0.134
+       awning-tricycle        220        532      0.271      0.173      0.134     0.0843
+                   bus        131        251      0.659      0.447       0.54      0.383
+                 motor        485       4886      0.487      0.431      0.418      0.183
+Speed: 0.2ms preprocess, 9.5ms inference, 0.0ms loss, 1.1ms postprocess per image
+FPS (include: preprocess, inference, postprocess):  92.15
+FPS (inference): 104.83
+Results saved to FPS\VIS-fleiou-yolo11n-SCS
